@@ -1,0 +1,207 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier Terra | Construtora e Arquitetura de Alto Padrão</title>
+  <meta name="description" content="Construtora e escritório de arquitetura especializados em projetos residenciais de alto padrão, com execução técnica precisa e design autoral." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <p class="preloader-percent" id="preloaderPercent">0%</p>
+      <div class="preloader-track">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio">Atelier Terra</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-menu">
+        <span class="menu-toggle-text">Menu</span>
+        <span class="menu-toggle-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav id="site-menu" class="site-menu" aria-label="Navegação principal">
+        <div class="site-menu-inner">
+          <a href="#sobre">Sobre</a>
+          <a href="#portfolio">Portfólio</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero-video">
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/videos/capa.png">
+        <source src="assets/videos/video.webm" type="video/webm" />
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <p class="kicker hero-reveal">Construtora e arquitetura premium</p>
+        <h1 class="hero-title">
+          <span class="line"><span class="word">Projetamos</span> <span class="word">e</span> <span class="word">construímos</span></span>
+          <span class="line"><span class="word">com</span> <span class="word accent">excelência</span> <span class="word">técnica</span></span>
+          <span class="line"><span class="word">e</span> <span class="word">elegância</span> <span class="word">atemporal</span></span>
+        </h1>
+        <p class="lead hero-reveal">Do estudo preliminar à entrega da obra, conduzimos cada etapa com precisão, transparência e padrão construtivo elevado para residências únicas.</p>
+        <div class="hero-actions hero-reveal">
+          <a class="btn" href="#contato">Solicitar proposta</a>
+          <a class="btn btn-ghost" href="#portfolio">Ver projetos</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section section-large">
+      <div class="container about-grid">
+        <figure class="about-media parallax fade-up">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=80" alt="Sala contemporânea com acabamento em madeira e pedra natural" />
+        </figure>
+
+        <div class="about-copy">
+          <p class="kicker fade-up">Sobre a empresa</p>
+          <h2 class="fade-up">Integramos <span class="accent">engenharia, arquitetura e execução</span> em um único fluxo</h2>
+          <p class="fade-up">Somos uma construtora com atuação em obras residenciais de alto padrão. Nossa equipe técnica acompanha cronograma, orçamento, qualidade e desempenho de cada sistema construtivo, garantindo resultado estético e funcional no longo prazo.</p>
+          <p class="fade-up">Com metodologia própria de gestão, reduzimos retrabalho, mantemos previsibilidade de custos e entregamos obras com acabamento rigoroso, respeitando o prazo acordado.</p>
+
+          <div class="metrics">
+            <article class="fade-up">
+              <strong>58</strong>
+              <span>obras concluídas</span>
+            </article>
+            <article class="fade-up">
+              <strong>16 anos</strong>
+              <span>de experiência no setor</span>
+            </article>
+            <article class="fade-up">
+              <strong>97%</strong>
+              <span>de satisfação dos clientes</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section section-large portfolio">
+      <div class="container">
+        <div class="section-head fade-up">
+          <p class="kicker">Portfólio</p>
+          <h2>Projetos que traduzem <span class="accent">solidez, conforto e valor patrimonial</span></h2>
+        </div>
+
+        <div class="portfolio-rail" aria-label="Carrossel de projetos">
+          <div class="portfolio-track">
+            <article class="project-card parallax">
+              <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=80" alt="Residência de alto padrão com fachada linear" />
+              <div class="project-meta">
+                <h3>Residência Horizonte</h3>
+                <p>420 m² | estrutura mista | prazo de 14 meses</p>
+              </div>
+            </article>
+
+            <article class="project-card parallax">
+              <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=80" alt="Área social integrada com grandes vãos" />
+              <div class="project-meta">
+                <h3>Casa Jardim das Pedras</h3>
+                <p>Interiores completos | marcenaria técnica</p>
+              </div>
+            </article>
+
+            <article class="project-card parallax">
+              <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1200&q=80" alt="Fachada contemporânea com paisagismo" />
+              <div class="project-meta">
+                <h3>Vila Terracota</h3>
+                <p>Residência térrea | desempenho térmico otimizado</p>
+              </div>
+            </article>
+
+            <article class="project-card parallax">
+              <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=1200&q=80" alt="Varanda gourmet com integração ao jardim" />
+              <div class="project-meta">
+                <h3>Casa Pátio Nobre</h3>
+                <p>Área de lazer premium | execução turnkey</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section section-large">
+      <div class="container">
+        <div class="section-head fade-up">
+          <p class="kicker">Serviços</p>
+          <h2>Atuação completa para obra <span class="accent">segura e bem executada</span></h2>
+        </div>
+
+        <div class="services-list">
+          <article class="service-item fade-up">
+            <span class="index">01</span>
+            <h3>Projeto Arquitetônico</h3>
+            <p>Estudo de viabilidade, anteprojeto, legalização e projeto executivo com detalhamento construtivo.</p>
+          </article>
+          <article class="service-item fade-up">
+            <span class="index">02</span>
+            <h3>Gerenciamento de Obra</h3>
+            <p>Planejamento físico-financeiro, gestão de equipes e fiscalização técnica com relatórios periódicos.</p>
+          </article>
+          <article class="service-item fade-up">
+            <span class="index">03</span>
+            <h3>Construção Turnkey</h3>
+            <p>Entrega completa da residência, incluindo acabamentos, instalações, marcenaria e paisagismo.</p>
+          </article>
+          <article class="service-item fade-up">
+            <span class="index">04</span>
+            <h3>Interiores de Alto Padrão</h3>
+            <p>Compatibilização técnica de interiores com foco em funcionalidade, conforto e materialidade nobre.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section section-large cta fade-up">
+      <div class="container cta-inner">
+        <p class="kicker">Vamos conversar</p>
+        <h2>Seu projeto com uma construtora que entrega <span class="accent">qualidade verificável</span></h2>
+        <p>Atendimento consultivo para terrenos, obras novas e retrofit residencial de alto padrão.</p>
+        <a class="btn" href="mailto:contato@atelierterra.com">contato@atelierterra.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Atelier Terra</p>
+        <p>Construtora e Arquitetura</p>
+      </div>
+      <div>
+        <p>Atendimento</p>
+        <p>Segunda a sexta, das 8h às 18h</p>
+      </div>
+      <div>
+        <p>Contato</p>
+        <p>contato@atelierterra.com | (11) 99999-0000</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
